@@ -8,7 +8,7 @@ of 70 images across 6 individuals.
 
 Open the Colab notebook, run all cells, and click the button:
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USERNAME/navel-biometrics/blob/main/demo.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/aviralgupta393/navel-biometrics/blob/main/demo.ipynb)
 
 The demo shows a random navel image and the model's predicted baby name with a confidence chart.
 
@@ -61,6 +61,14 @@ navel-biometrics/
 ├── demo.ipynb             # interactive Colab demo
 └── requirements.txt
 ```
+
+## Results
+
+### Training Curves
+![Training Curves](model/training_curves.png)
+
+### Confusion Matrix
+![Confusion Matrix](model/confusion_matrix.png)
 
 ## Limitations
 
